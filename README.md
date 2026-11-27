@@ -1,0 +1,61 @@
+
+# 🚀 LeetCode Solutions | DSA
+
+![Language](https://img.shields.io/badge/Language-C++-blue)
+![Platform](https://img.shields.io/badge/Platform-LeetCode-orange)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen)
+
+## 📌 About This Repository
+
+This repository contains my LeetCode solutions in C++, showcasing my journey of mastering Data Structures and Algorithms (DSA), strengthening problem-solving skills, and preparing for technical interviews.
+
+I focus on developing efficient solutions while improving my understanding of time and space complexity.
+
+## 📚 Topics
+
+- Arrays and Strings
+- Searching and Sorting
+- Binary Search
+- Linked Lists
+- Stacks and Queues
+- Hashing
+- Recursion and Backtracking
+- Trees and Binary Search Trees
+- Graphs
+- Dynamic Programming
+- Greedy Algorithms
+- Sliding Window
+- Two Pointers
+- Bit Manipulation
+- Heaps and Priority Queues
+
+## 💻 Programming Language
+
+- C++
+
+## 🎯 Objectives
+
+- Strengthen Data Structures and Algorithms fundamentals.
+- Improve logical thinking and problem-solving abilities.
+- Explore efficient and optimized approaches.
+- Maintain consistency in competitive programming.
+- Prepare for coding assessments and technical interviews.
+
+## 📂 Repository Structure
+
+Each problem is organized in a separate directory containing its solution.
+
+## 📈 Coding Profiles
+
+- [LeetCode](https://leetcode.com/u/tanisha_g22/)
+- [GitHub](https://github.com/tanishaguptaa115)
+
+## ✨ Continuous Learning
+
+This repository is regularly updated as I solve new problems and explore different algorithmic approaches.
+
+---
+
+⭐ Feel free to explore the repository!
+
+**Consistency is the key to mastery. Happy Coding! 🚀**
