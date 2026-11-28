@@ -65,6 +65,7 @@ This repository is regularly updated as I solve new problems and explore differe
 ## Array
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0073-set-matrix-zeroes) |
 ## Hash Table
 |  |
@@ -73,5 +74,10 @@ This repository is regularly updated as I solve new problems and explore differe
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0073-set-matrix-zeroes) |
+## Math
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
