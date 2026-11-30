@@ -66,6 +66,7 @@ This repository is regularly updated as I solve new problems and explore differe
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0073-set-matrix-zeroes) |
 ## Hash Table
 |  |
@@ -75,9 +76,14 @@ This repository is regularly updated as I solve new problems and explore differe
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0073-set-matrix-zeroes) |
 ## Math
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0048-rotate-image) |
+## Simulation
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
