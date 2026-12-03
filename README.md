@@ -69,11 +69,13 @@ This repository is regularly updated as I solve new problems and explore differe
 | [0054-spiral-matrix](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0073-set-matrix-zeroes) |
 | [0118-pascals-triangle](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0118-pascals-triangle) |
+| [0229-majority-element-ii](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0229-majority-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0560-subarray-sum-equals-k) |
 ## Hash Table
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0073-set-matrix-zeroes) |
+| [0229-majority-element-ii](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0229-majority-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0560-subarray-sum-equals-k) |
 ## Matrix
 |  |
@@ -97,4 +99,16 @@ This repository is regularly updated as I solve new problems and explore differe
 |  |
 | ------- |
 | [0118-pascals-triangle](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0118-pascals-triangle) |
+## Sorting
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0229-majority-element-ii) |
+## Counting
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0229-majority-element-ii) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
