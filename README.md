@@ -66,6 +66,7 @@ This repository is regularly updated as I solve new problems and explore differe
 |  |
 | ------- |
 | [0015-3sum](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0015-3sum) |
+| [0018-4sum](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0018-4sum) |
 | [0048-rotate-image](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0073-set-matrix-zeroes) |
@@ -104,6 +105,7 @@ This repository is regularly updated as I solve new problems and explore differe
 |  |
 | ------- |
 | [0015-3sum](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0015-3sum) |
+| [0018-4sum](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0018-4sum) |
 | [0229-majority-element-ii](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0229-majority-element-ii) |
 ## Counting
 |  |
@@ -117,4 +119,5 @@ This repository is regularly updated as I solve new problems and explore differe
 |  |
 | ------- |
 | [0015-3sum](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0015-3sum) |
+| [0018-4sum](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0018-4sum) |
 <!---LeetCode Topics End-->
