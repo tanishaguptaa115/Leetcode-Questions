@@ -74,6 +74,7 @@ This repository is regularly updated as I solve new problems and explore differe
 | [0118-pascals-triangle](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0118-pascals-triangle) |
 | [0229-majority-element-ii](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0229-majority-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0560-subarray-sum-equals-k) |
+| [0645-set-mismatch](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0645-set-mismatch) |
 | [2965-find-missing-and-repeated-values](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/2965-find-missing-and-repeated-values) |
 ## Hash Table
 |  |
@@ -81,6 +82,7 @@ This repository is regularly updated as I solve new problems and explore differe
 | [0073-set-matrix-zeroes](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0073-set-matrix-zeroes) |
 | [0229-majority-element-ii](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0229-majority-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0560-subarray-sum-equals-k) |
+| [0645-set-mismatch](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0645-set-mismatch) |
 | [2965-find-missing-and-repeated-values](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/2965-find-missing-and-repeated-values) |
 ## Matrix
 |  |
@@ -113,6 +115,7 @@ This repository is regularly updated as I solve new problems and explore differe
 | [0018-4sum](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0018-4sum) |
 | [0088-merge-sorted-array](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0088-merge-sorted-array) |
 | [0229-majority-element-ii](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0229-majority-element-ii) |
+| [0645-set-mismatch](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0645-set-mismatch) |
 ## Counting
 |  |
 | ------- |
@@ -127,4 +130,8 @@ This repository is regularly updated as I solve new problems and explore differe
 | [0015-3sum](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0018-4sum) |
 | [0088-merge-sorted-array](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0088-merge-sorted-array) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0645-set-mismatch](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0645-set-mismatch) |
 <!---LeetCode Topics End-->
