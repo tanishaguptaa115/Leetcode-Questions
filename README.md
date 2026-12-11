@@ -163,4 +163,16 @@ This repository is regularly updated as I solve new problems and explore differe
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0493-reverse-pairs) |
+## String
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/1021-remove-outermost-parentheses) |
+## Stack
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/1021-remove-outermost-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/1021-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
