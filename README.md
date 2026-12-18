@@ -96,6 +96,7 @@ This repository is regularly updated as I solve new problems and explore differe
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0048-rotate-image) |
+| [1903-largest-odd-number-in-string](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/1903-largest-odd-number-in-string) |
 | [2965-find-missing-and-repeated-values](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/2965-find-missing-and-repeated-values) |
 ## Simulation
 |  |
@@ -169,6 +170,7 @@ This repository is regularly updated as I solve new problems and explore differe
 | ------- |
 | [0151-reverse-words-in-a-string](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0151-reverse-words-in-a-string) |
 | [1021-remove-outermost-parentheses](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/1021-remove-outermost-parentheses) |
+| [1903-largest-odd-number-in-string](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/1903-largest-odd-number-in-string) |
 ## Stack
 |  |
 | ------- |
@@ -177,4 +179,8 @@ This repository is regularly updated as I solve new problems and explore differe
 |  |
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/1021-remove-outermost-parentheses) |
+## Greedy
+|  |
+| ------- |
+| [1903-largest-odd-number-in-string](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/1903-largest-odd-number-in-string) |
 <!---LeetCode Topics End-->
