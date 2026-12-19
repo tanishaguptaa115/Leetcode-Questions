@@ -65,6 +65,7 @@ This repository is regularly updated as I solve new problems and explore differe
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0018-4sum) |
 | [0048-rotate-image](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0048-rotate-image) |
@@ -168,6 +169,7 @@ This repository is regularly updated as I solve new problems and explore differe
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0014-longest-common-prefix) |
 | [0151-reverse-words-in-a-string](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0151-reverse-words-in-a-string) |
 | [1021-remove-outermost-parentheses](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/1021-remove-outermost-parentheses) |
 | [1903-largest-odd-number-in-string](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/1903-largest-odd-number-in-string) |
@@ -183,4 +185,8 @@ This repository is regularly updated as I solve new problems and explore differe
 |  |
 | ------- |
 | [1903-largest-odd-number-in-string](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/1903-largest-odd-number-in-string) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
