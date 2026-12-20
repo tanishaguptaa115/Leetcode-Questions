@@ -84,6 +84,7 @@ This repository is regularly updated as I solve new problems and explore differe
 | [0073-set-matrix-zeroes](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0073-set-matrix-zeroes) |
 | [0205-isomorphic-strings](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0242-valid-anagram) |
 | [0560-subarray-sum-equals-k](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0645-set-mismatch) |
 | [2965-find-missing-and-repeated-values](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/2965-find-missing-and-repeated-values) |
@@ -119,6 +120,7 @@ This repository is regularly updated as I solve new problems and explore differe
 | [0018-4sum](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0018-4sum) |
 | [0088-merge-sorted-array](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0088-merge-sorted-array) |
 | [0229-majority-element-ii](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0242-valid-anagram) |
 | [0645-set-mismatch](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0645-set-mismatch) |
 ## Counting
 |  |
@@ -173,6 +175,7 @@ This repository is regularly updated as I solve new problems and explore differe
 | [0014-longest-common-prefix](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0014-longest-common-prefix) |
 | [0151-reverse-words-in-a-string](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0205-isomorphic-strings) |
+| [0242-valid-anagram](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0242-valid-anagram) |
 | [0796-rotate-string](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0796-rotate-string) |
 | [1021-remove-outermost-parentheses](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/1021-remove-outermost-parentheses) |
 | [1903-largest-odd-number-in-string](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/1903-largest-odd-number-in-string) |
