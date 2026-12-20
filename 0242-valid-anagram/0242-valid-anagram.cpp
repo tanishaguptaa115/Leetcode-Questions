@@ -64,3 +64,50 @@ SPACE COMPLEXITY : O(1)
 n = length of string s
 m = length of string t
 */
+
+
+
+
+// class Solution {
+// public:
+//     int remAnagram(string &s1, string &s2) {
+
+//         vector<int> count(26, 0);
+
+//         for(char ch : s1) {
+//             count[ch - 'a']++;
+//         }
+
+//         for(char ch : s2) {
+//             count[ch - 'a']--;
+//         }
+
+//         int ans = 0;
+
+//         for(int i = 0; i < 26; i++) {
+//             ans += abs(count[i]);
+//         }
+
+//         return ans;
+//     }
+// };
+
+/*
+count(26, 0) : Creates a frequency vector initialized with 0.
+
+ch - 'a'     : Converts a character into its corresponding index.
+
+++           : Increases the frequency of characters in s1.
+
+--           : Decreases the frequency of characters in s2.
+
+ans          : Stores the minimum number of removals.
+
+abs()        : Returns the absolute value of a number.
+               Example: abs(-2) = 2, abs(2) = 2.
+
++=           : Adds the value to the existing answer.
+
+return ans   : Returns the total number of characters
+               that need to be removed.
+*/
