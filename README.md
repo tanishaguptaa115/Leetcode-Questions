@@ -179,6 +179,7 @@ This repository is regularly updated as I solve new problems and explore differe
 ## String
 |  |
 | ------- |
+| [0008-string-to-integer-atoi](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0008-string-to-integer-atoi) |
 | [0012-integer-to-roman](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0014-longest-common-prefix) |
