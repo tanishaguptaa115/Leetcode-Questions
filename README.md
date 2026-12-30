@@ -77,6 +77,7 @@ This repository is regularly updated as I solve new problems and explore differe
 | [0493-reverse-pairs](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0493-reverse-pairs) |
 | [0560-subarray-sum-equals-k](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0645-set-mismatch) |
+| [1539-kth-missing-positive-number](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/1539-kth-missing-positive-number) |
 | [2965-find-missing-and-repeated-values](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/2965-find-missing-and-repeated-values) |
 ## Hash Table
 |  |
@@ -152,6 +153,7 @@ This repository is regularly updated as I solve new problems and explore differe
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0493-reverse-pairs) |
+| [1539-kth-missing-positive-number](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/1539-kth-missing-positive-number) |
 ## Divide and Conquer
 |  |
 | ------- |
