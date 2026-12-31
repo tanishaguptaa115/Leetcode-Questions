@@ -93,6 +93,7 @@ This repository is regularly updated as I solve new problems and explore differe
 | [0560-subarray-sum-equals-k](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0645-set-mismatch) |
 | [0992-subarrays-with-k-different-integers](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0992-subarrays-with-k-different-integers) |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [2965-find-missing-and-repeated-values](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/2965-find-missing-and-repeated-values) |
 ## Matrix
 |  |
@@ -137,6 +138,7 @@ This repository is regularly updated as I solve new problems and explore differe
 | [0229-majority-element-ii](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0229-majority-element-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0451-sort-characters-by-frequency) |
 | [0992-subarrays-with-k-different-integers](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0992-subarrays-with-k-different-integers) |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -195,6 +197,7 @@ This repository is regularly updated as I solve new problems and explore differe
 | [0796-rotate-string](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0796-rotate-string) |
 | [1021-remove-outermost-parentheses](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1903-largest-odd-number-in-string](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/1903-largest-odd-number-in-string) |
 ## Stack
 |  |
