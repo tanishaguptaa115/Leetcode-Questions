@@ -79,6 +79,7 @@ This repository is regularly updated as I solve new problems and explore differe
 | [0645-set-mismatch](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0645-set-mismatch) |
 | [0992-subarrays-with-k-different-integers](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0992-subarrays-with-k-different-integers) |
 | [1539-kth-missing-positive-number](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/1539-kth-missing-positive-number) |
+| [2404-most-frequent-even-element](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/2404-most-frequent-even-element) |
 | [2965-find-missing-and-repeated-values](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/2965-find-missing-and-repeated-values) |
 ## Hash Table
 |  |
@@ -94,6 +95,7 @@ This repository is regularly updated as I solve new problems and explore differe
 | [0645-set-mismatch](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0645-set-mismatch) |
 | [0992-subarrays-with-k-different-integers](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0992-subarrays-with-k-different-integers) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [2404-most-frequent-even-element](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/2404-most-frequent-even-element) |
 | [2965-find-missing-and-repeated-values](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/2965-find-missing-and-repeated-values) |
 ## Matrix
 |  |
@@ -139,6 +141,7 @@ This repository is regularly updated as I solve new problems and explore differe
 | [0451-sort-characters-by-frequency](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0451-sort-characters-by-frequency) |
 | [0992-subarrays-with-k-different-integers](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/0992-subarrays-with-k-different-integers) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [2404-most-frequent-even-element](https://github.com/tanishaguptaa115/Leetcode-Questions/tree/master/2404-most-frequent-even-element) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
